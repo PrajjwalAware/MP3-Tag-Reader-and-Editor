@@ -43,13 +43,13 @@ Display help:
 
 ## Build
 
-Compile the C source files from the repository root:
+Compile the source files from the repository root:
 
 ```bash
 gcc -std=c11 -Wall -Wextra -Wpedantic main.c edit.c validate.c view.c -o mp3_tag_editor
 ```
 
-Use your own MP3 file as the input:
+Use your own MP3 file as input:
 
 ```bash
 ./mp3_tag_editor -v path/to/song.mp3
@@ -71,8 +71,7 @@ The code is organized into separate modules for viewing metadata, editing frames
 
 - Work on a copy of an MP3 file first. Editing modifies the input file.
 - The implementation supports selected ID3 text frames; it is not a general-purpose MP3 metadata library.
-- Do not commit personal music files or generated executables. Use your own test audio locally.
-- The repository currently contains a legacy `mp3sub/` duplicate source directory; the root-level source files are the documented build path.
+- Use your own test audio locally. Audio files and generated executables are excluded from future commits.
 
 ## Author
 
