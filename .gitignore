@@ -1,0 +1,15 @@
+# Build outputs
+*.exe
+*.o
+*.out
+/build/
+/bin/
+/temp.mp3
+
+# Local audio test files (already tracked files are unaffected)
+*.mp3
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
